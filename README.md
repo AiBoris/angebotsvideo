@@ -1,5 +1,12 @@
 # Angebotsvideo
 
+Zwei Skills für KI-Agenten:
+
+1. **angebotsvideo**: komplette Angebotsseite mit eingebettetem Video, PDF, Chatbot und CTA.
+2. **angebotsvideo-sendr**: HTML-Block, der das Angebot visuell aufbereitet. Das Video entsteht per Webcam in der Sendr Chrome Extension, der Block kommt ins HTML-Feld derselben Extension.
+
+## angebotsvideo
+
 Ein Skill für KI-Agenten, der aus einem Angebot eine eigene Angebotsseite baut: Video oben, das Angebot als PDF direkt im Browser darunter, ein Chatbot für Fragen zum Angebot daneben und ein frei belegbarer Call-to-Action-Button. Das Ergebnis ist ein vollständiger HTML-Code, bereit für einen HTML-Block in [Sendr](https://sendr.cello.so/s0xjHXOogu0).
 
 Läuft mit Claude (claude.ai, Claude Code), Codex, Cursor, Gemini CLI, Windsurf und anderen Agenten, die das SKILL.md-Format lesen.
@@ -29,6 +36,19 @@ npx skills add AiBoris/angebotsvideo --global --copy --all
 3. Ein Konto bei [Sendr](https://sendr.cello.so/s0xjHXOogu0) zum Veröffentlichen
 
 Beim ersten Einsatz legt der Skill die Datei `angebotsvideo-profil.md` im Drive-Ordner «Angebotsvideo» an. Darin stehen Name, Firma, Logo, Farbe, Kontakt sowie die Links zu Impressum und Datenschutz. Danach fragt er nur noch die Angaben zum jeweiligen Angebot ab.
+
+## angebotsvideo-sendr
+
+Ablauf:
+
+1. Angebot an die KI geben, sie baut den HTML-Block.
+2. In der Sendr Chrome Extension ein Video mit der Webcam aufnehmen.
+3. Den HTML-Block in das HTML-Feld der Extension einfügen.
+4. Die URL der Sendr-Seite in E-Mail oder Nachricht einfügen.
+
+Nutzt dieselbe Profil-Datei wie «angebotsvideo». vidlyz ist optional (ein allgemeiner Bot, Embed-Code im Profil).
+
+Installation: wie oben, mit `AiBoris/angebotsvideo@angebotsvideo-sendr` bei `npx skills add`.
 
 ## Lizenz
 
