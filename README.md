@@ -3,7 +3,7 @@
 Zwei Skills für KI-Agenten:
 
 1. **angebotsvideo**: komplette Angebotsseite mit eingebettetem Video, PDF, Chatbot und CTA.
-2. **angebotsvideo-sendr**: HTML-Block, der das Angebot visuell aufbereitet. Das Video entsteht per Webcam in der Sendr Chrome Extension, der Block kommt ins HTML-Feld derselben Extension.
+2. **angebotsvideo-sendr**: Überschrift, Subtitel und ein interaktiver HTML-Block, der das Angebot wie ein nochmaliges Infogespräch aufbereitet. Das Video entsteht per Webcam in der Sendr Chrome Extension.
 
 ## angebotsvideo
 
@@ -39,14 +39,22 @@ Beim ersten Einsatz legt der Skill die Datei `angebotsvideo-profil.md` im Drive-
 
 ## angebotsvideo-sendr
 
+Der Skill liefert drei Elemente für ein Sendr-Template:
+
+1. Überschrift (persönlicher Gruss) als Text für die Video-Sektion
+2. Subtitel (eine kurze Aussage) als Text für die Video-Sektion
+3. Embedded Code für «Add section → Custom Embed»
+
+Der HTML-Block ergänzt das Angebots-PDF, statt es zu kopieren: ein schlanker Einstieg mit Kennzahlen, darunter Ablauf, Nutzen, Leistungen, Varianten mit Preis-Umschalter, häufige Fragen und das PDF zum Download mit Vorschau. Jeder Punkt wird in 2 bis 4 Sätzen erklärt, wie in einem Infogespräch. Optional übernimmt der Skill Farben, Begriffe und Anrede von der Webseite des Kunden. Der Code ist auf Sendr abgestimmt: nur ASCII, passt seine Höhe selbst an, unter 60 KB.
+
 Ablauf:
 
-1. Angebot an die KI geben, sie baut den HTML-Block.
+1. Angebot (und optional die Webseite des Kunden) an die KI geben.
 2. In der Sendr Chrome Extension ein Video mit der Webcam aufnehmen.
-3. Den HTML-Block in das HTML-Feld der Extension einfügen.
+3. Überschrift und Subtitel in die Video-Sektion, den HTML-Block als Custom Embed einfügen. PDF-Platzhalter durch den Link ersetzen.
 4. Die URL der Sendr-Seite in E-Mail oder Nachricht einfügen.
 
-Nutzt dieselbe Profil-Datei wie «angebotsvideo». vidlyz ist optional (ein allgemeiner Bot, Embed-Code im Profil).
+Nutzt dieselbe Profil-Datei wie «angebotsvideo» (mit zusätzlichen Farb- und Schriftfeldern). vidlyz ist optional (ein allgemeiner Bot, Embed-Code im Profil).
 
 Installation: wie oben, mit `AiBoris/angebotsvideo@angebotsvideo-sendr` bei `npx skills add`.
 
