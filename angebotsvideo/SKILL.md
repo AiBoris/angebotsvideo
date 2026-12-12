@@ -345,7 +345,6 @@ CSS und Script unverändert übernehmen, nur die Theme-Werte aus Profil oder Web
 </div>
 <div class="avs-foot">
   <a href="IMPRESSUM_URL" target="_blank" rel="noopener">Impressum</a> &middot; <a href="DATENSCHUTZ_URL" target="_blank" rel="noopener">Datenschutz</a><br>
-  Seite ver&ouml;ffentlicht mit <a href="https://sendr.cello.so/s0xjHXOogu0" target="_blank" rel="noopener">Sendr</a><br>
   <span class="avs-credit">Skill pr&auml;sentiert von <a href="https://boristomasi.com" target="_blank" rel="noopener">Boris Tomasi</a></span>
 </div>
 ```
