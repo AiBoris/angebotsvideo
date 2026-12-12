@@ -47,7 +47,6 @@ Gleiche Profil-Datei wie im Skill «angebotsvideo»: `angebotsvideo-profil.md` i
 - E-Mail: 
 - Impressum-URL: 
 - Datenschutz-URL: 
-- vidlyz-Embed-Code (optional, ein allgemeiner Bot): 
 ```
 
 Name oder Firma muss vorhanden sein. Impressum- und Datenschutz-URL sind Pflicht, nur als Links. Fehlen sie, in der ersten Rückfrage danach fragen.
@@ -118,7 +117,7 @@ Sendr setzt den Block in einen eigenen iframe mit fester Höhe und überschreibt
 5. Kein `100vh` im Block. Das Script passt die Höhe des Sendr-iframes an den Inhalt an, auch beim Auf- und Zuklappen.
 6. Block unter 60 000 Bytes (Sendr verwirft grössere Blöcke ohne Meldung).
 7. Kein `{{…}}` im fertigen Block: Sendr liest doppelte geschweifte Klammern als Variablen. Alle Platzhalter der Vorlage ersetzen.
-8. JavaScript nur das Script aus der Vorlage und ein vidlyz-Embed, falls im Profil vorhanden (unverändert vor dem Footer). Das Script liefert die Interaktivität: Varianten-Tabs, PDF-Vorschau per Klick, sanftes Einblenden beim Scrollen und die Höhenanpassung. Aufklappen läuft ohne Script über `<details>`.
+8. JavaScript nur das Script aus der Vorlage, keine weiteren Einbindungen (kein Chatbot, kein Tracking). Das Script liefert die Interaktivität: Varianten-Tabs, PDF-Vorschau per Klick, sanftes Einblenden beim Scrollen und die Höhenanpassung. Aufklappen läuft ohne Script über `<details>`.
 9. Abschnitts-Überschriften (h3) und Kicker direkt in Grossbuchstaben schreiben, Umlaute als `&Auml;` `&Ouml;` `&Uuml;` (z. B. `H&Auml;UFIGE FRAGEN`). Kein `text-transform:uppercase`: damit gehen in manchen Browsern die Umlaut-Punkte verloren.
 
 ## 6. Vorlage
@@ -320,12 +319,10 @@ CSS und Script unverändert übernehmen, nur die Theme-Werte aus Profil oder Web
 </div>
 <div class="avs-foot">
   <a href="IMPRESSUM_URL" target="_blank" rel="noopener">Impressum</a> &middot; <a href="DATENSCHUTZ_URL" target="_blank" rel="noopener">Datenschutz</a><br>
-  Chatbot von <a href="https://vidlyz.com/" target="_blank" rel="noopener">vidlyz</a> &middot; Seite ver&ouml;ffentlicht mit <a href="https://sendr.cello.so/s0xjHXOogu0" target="_blank" rel="noopener">Sendr</a><br>
+  Seite ver&ouml;ffentlicht mit <a href="https://sendr.cello.so/s0xjHXOogu0" target="_blank" rel="noopener">Sendr</a><br>
   <span class="avs-credit">Skill pr&auml;sentiert von <a href="https://boristomasi.com" target="_blank" rel="noopener">Boris Tomasi</a></span>
 </div>
 ```
-
-Ist kein vidlyz-Embed im Profil, fällt «Chatbot von vidlyz» im Footer weg.
 
 ### Icons (Inhalt für `<svg viewBox="0 0 24 24">`)
 
@@ -378,7 +375,7 @@ Ist kein vidlyz-Embed im Profil, fällt «Chatbot von vidlyz» im Footer weg.
 ## Was der Skill nicht macht
 
 1. Kein Video einbetten oder aufnehmen: das Video kommt aus der Sendr Extension.
-2. Keinen vidlyz-Chatbot bauen: nur den Embed-Code aus dem Profil verwenden.
+2. Keinen Chatbot und keine weiteren Integrationen einbauen.
 3. Das PDF nicht nachbauen und keine Marketingseite: Infogespräch statt Floskeln.
 4. Keine Personalisierung aus anderen Quellen als der Webseite des Empfängers.
 5. Keine Layout-Varianten und keine Rückfragen zum Design.
