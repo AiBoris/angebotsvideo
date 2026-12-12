@@ -31,6 +31,7 @@ Gleiche Profil-Datei wie im Skill «angebotsvideo-sendr»: `angebotsvideo-profil
 
 - Name: 
 - Firma: 
+- Logo: (URL oder Datei-Link aus Drive)
 - Akzentfarbe: #1D4ED8
 - Hervorhebung (hell): #93C5FD
 - Dunkel 1 / Dunkel 2 (Verlauf): #0F172A / #1E3A8A
@@ -44,6 +45,15 @@ Gleiche Profil-Datei wie im Skill «angebotsvideo-sendr»: `angebotsvideo-profil
 
 Name oder Firma muss vorhanden sein. Impressum- und Datenschutz-URL sind Pflicht, nur als Links. Fehlen sie, in der ersten Rückfrage danach fragen.
 
+Logo (optional): als URL angeben ODER als Datei (PNG, JPG, SVG) hochladen.
+
+1. URL: direkt verwenden.
+2. Hochgeladene Datei und Google Drive verbunden: im Ordner «Angebotsvideo» ablegen, Freigabe «Jeder mit dem Link», im Profil als `https://drive.google.com/thumbnail?id=DATEI-ID&sz=w400` eintragen.
+3. Hochgeladene Datei ohne Drive: als Data-URI (`data:image/png;base64,…`) einsetzen, wenn die Datei unter 15 KB ist (der Block muss unter 60 KB bleiben). Sonst um eine URL bitten.
+4. Kein Logo: Logo-Zeile im Block weglassen.
+
+Bei der Abfrage nennen: «Logo als URL oder Datei hochladen (optional)».
+
 ## 1. Angebot lesen
 
 Frage nur nach, was fehlt, in EINER nummerierten Nachricht:
@@ -51,12 +61,12 @@ Frage nur nach, was fehlt, in EINER nummerierten Nachricht:
 1. Name des Empfängers (Person und Firma)
 2. Das Angebot selbst, falls noch nicht geliefert
 3. Video-Link (YouTube, Vimeo, Loom oder Google Drive)
-4. Optional: die Webseite des Empfängers (für die Personalisierung)
-5. Optional: Link zum Angebots-PDF (sonst Platzhalter)
+4. Optional: Link zum Angebots-PDF (sonst Platzhalter)
+5. Optional, für die Personalisierung: Webseite des Empfängers, Zusammenfassung des Angebotsmeetings, Link zum Meeting-Protokoll (z. B. tl;dv)
 
 Ziehe daraus: Ergebnis für den Empfänger, Ausgangslage, harte Zahlen, Ablauf, Nutzen, Leistungen, Varianten mit Preisen, Optionen, Zusatzkosten, Bedingungen, Zeitrahmen, nächster Schritt.
 
-Erfinde nichts. Jeder Satz im Block muss sich auf eine Stelle im Angebot (oder auf die Webseite des Empfängers) zurückführen lassen. Keine Annahmen über die Lage des Empfängers («ihr wachst», «Sie verlieren Kunden»), keine Zusatzversprechen («spart Zeit», «Papier braucht es nicht»), wenn sie nicht im Angebot stehen.
+Erfinde nichts. Jeder Satz im Block muss sich auf eine Stelle im Angebot, auf die Webseite des Empfängers oder auf das Angebotsmeeting (Zusammenfassung oder Protokoll) zurückführen lassen. Keine Annahmen über die Lage des Empfängers («ihr wachst», «Sie verlieren Kunden»), keine Zusatzversprechen («spart Zeit», «Papier braucht es nicht»), wenn sie nicht im Angebot stehen.
 
 ### Video-Link umwandeln
 
@@ -75,14 +85,15 @@ Andere Quellen: nach einem Embed-Link fragen.
 2. Ist Google Drive verbunden und liegt das PDF nur als Datei vor, anbieten, es in den Ordner «Angebotsvideo» hochzuladen und per Link freizugeben. Vorher sagen, dass es dann für alle mit dem Link sichtbar ist.
 3. Sonst Platzhalter `PDF_DOWNLOAD_LINK` und `PDF_PREVIEW_LINK` setzen und in den Annahmen nennen.
 
-## 2. Optional: Personalisierung über die Webseite des Empfängers
+## 2. Optional: Personalisierung
 
-Nur wenn eine URL vorliegt. Keine weiteren Quellen (keine Transkripte, keine Abfragen).
+Nutze, was vorliegt. Alles ist optional, ohne Angaben wird nur mit dem Angebot gearbeitet.
 
-1. Webseite lesen (Startseite, bei Bedarf eine Unterseite).
-2. Übernehmen: Farben (Dunkelton, Akzent, Hervorhebung), Begriffe und Tonalität (Sie oder du, Fachwörter wie «Hotelier», «Systemanalyse»), ein Icon, das zum Kunden passt.
-3. Den Claim der Webseite höchstens als Anklang verwenden, nie als Slogan in der Headline.
-4. Ohne URL: Farben und Schrift aus dem Profil, Anrede wie im Angebot.
+1. **Webseite des Empfängers** (Startseite, bei Bedarf eine Unterseite): Farben (Dunkelton, Akzent, Hervorhebung), Begriffe und Tonalität (Sie oder du, Fachwörter wie «Hotelier», «Systemanalyse»), ein Icon, das zum Kunden passt. Den Claim höchstens als Anklang verwenden, nie als Slogan in der Headline.
+2. **Zusammenfassung des Angebotsmeetings** (Text vom Nutzer): Anliegen, Prioritäten und Begriffe des Empfängers. Daraus Reihenfolge und Gewichtung der Nutzen, Fragen und Beispiele ableiten, in den Worten des Empfängers.
+3. **Link zum Meeting-Protokoll** (z. B. tl;dv): lesen, wenn ein passender Connector oder Zugriff da ist. Sonst den Nutzer bitten, die Zusammenfassung oder das Transkript einzufügen. Gleich verwenden wie die Zusammenfassung.
+4. Aus dem Meeting nur übernehmen, was der Empfänger selbst gesagt oder bestätigt hat. Keine Zitate von Dritten, keine internen Notizen, nichts Vertrauliches (z. B. Budgets anderer Anbieter). Preise und Leistungen immer nur aus dem Angebot.
+5. Ohne Webseite: Farben und Schrift aus dem Profil, Anrede wie im Angebot.
 
 Farben: Akzent (Text, Rahmen, Preise) muss auf Weiss gut lesbar sein. Die Hervorhebung erscheint auf dunklem Grund und als Badge mit dunkler Schrift.
 
@@ -101,7 +112,7 @@ Farben: Akzent (Text, Rahmen, Preise) muss auf Weiss gut lesbar sein. Die Hervor
 
 Abschnitte in dieser Reihenfolge, leere weglassen:
 
-1. **Kopf:** Gruss, Subtitel und Video (16:9, abgerundet). Ohne Video-Link nachfragen, nicht weglassen.
+1. **Kopf:** Logo (optional, klein und zentriert), Gruss, Subtitel und Video (16:9, abgerundet). Ohne Video-Link nachfragen, nicht weglassen.
 2. **Hero** (dunkler Verlauf): Kicker «<Angebot> für <Firma>», Headline, Intro mit höchstens 1 bis 2 kurzen Sätzen (zusammen max. ca. 25 Wörter), 3 bis 4 Zahlen aus dem Angebot. Der Hero darf nicht überladen wirken: keine Ausgangslage im Detail, keine Begründungen. Die Ausführlichkeit gehört in die Abschnitte darunter.
 3. **So läuft es** (3 Schritte mit Icon und je 2 bis 3 Sätzen, mit Zeitpunkt und Begründung).
 4. **Was Sie davon haben** (3 bis 4 Nutzen mit Icon und je 2 bis 3 Sätzen Erklärung). Hier darf die Ausgangslage aus dem Angebot vorkommen. Gibt es zwei Seiten mit Nutzen (z. B. Empfänger und dessen Kunden), zwei Spalten mit Kopfzeile.
@@ -219,6 +230,8 @@ CSS und Script unverändert übernehmen, nur die Theme-Werte aus Profil oder Web
   .avs-foot{text-align:center;color:var(--muted);font-size:12px;margin-top:32px;line-height:1.8}
   .avs-foot a{color:var(--muted)}
   .avs-credit{font-size:11px;opacity:.8}
+  .avs-logo{text-align:center;margin:0 0 18px}
+  .avs-logo img{height:40px;width:auto;max-width:200px}
   .avs-js .avs-rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
   .avs-js .avs-rv.avs-in{opacity:1;transform:none}
   @media (max-width:600px){
@@ -276,6 +289,9 @@ CSS und Script unverändert übernehmen, nur die Theme-Werte aus Profil oder Web
 ### Bausteine
 
 ```html
+<!-- Logo (optional, nur wenn im Profil) -->
+<div class="avs-logo"><img src="LOGO" alt="FIRMA"></div>
+
 <!-- Kopf: Gruss, Subtitel, Video -->
 <div class="avs-top">
   <h1 class="avs-hello">GRUSS</h1>
@@ -400,5 +416,5 @@ CSS und Script unverändert übernehmen, nur die Theme-Werte aus Profil oder Web
 1. Kein Video aufnehmen: der Nutzer bringt den Link aus seinem eigenen Tool mit.
 2. Keinen Chatbot und keine weiteren Integrationen einbauen.
 3. Das PDF nicht nachbauen und keine Marketingseite: Infogespräch statt Floskeln.
-4. Keine Personalisierung aus anderen Quellen als der Webseite des Empfängers.
+4. Keine Personalisierung aus anderen Quellen als Webseite, Meeting-Zusammenfassung oder Meeting-Protokoll.
 5. Keine Layout-Varianten und keine Rückfragen zum Design.

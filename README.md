@@ -19,7 +19,7 @@ Läuft mit Claude (claude.ai, Claude Code), Codex, Cursor, Gemini CLI, Windsurf 
 4. Call-to-Action: Anruf, E-Mail, Termin oder Link
 5. Kontaktzeile, Impressum und Datenschutz des Absenders
 
-Optional übernimmt der Skill Farben, Begriffe und Anrede von der Webseite des Kunden. Der Code ist auf Sendr abgestimmt: nur ASCII, passt seine Höhe selbst an, unter 60 KB.
+Optional personalisiert der Skill den Block mit der Webseite des Kunden, einer Zusammenfassung des Angebotsmeetings oder dem Link zum Meeting-Protokoll (z. B. tl;dv). Der Code ist auf Sendr abgestimmt: nur ASCII, passt seine Höhe selbst an, unter 60 KB.
 
 ## Installation
 
@@ -33,10 +33,10 @@ npx skills add AiBoris/angebotsvideo --global --copy --all
 
 ## Voraussetzungen
 
-1. Optional: Google-Drive-Verbindung im Agenten (für das PDF und die Profil-Datei)
+1. Optional: Google-Drive-Verbindung im Agenten (für PDF, Logo und Profil-Datei)
 2. Ein Konto bei [Sendr](https://sendr.cello.so/s0xjHXOogu0) zum Veröffentlichen
 
-Beim ersten Einsatz legt der Skill die Datei `angebotsvideo-profil.md` im Drive-Ordner «Angebotsvideo» an. Darin stehen Name, Firma, Farbe, Kontakt sowie die Links zu Impressum und Datenschutz. Danach fragt er nur noch die Angaben zum jeweiligen Angebot ab.
+Beim ersten Einsatz legt der Skill die Datei `angebotsvideo-profil.md` im Drive-Ordner «Angebotsvideo» an. Darin stehen Name, Firma, Logo (URL oder hochgeladene Datei), Farben, Kontakt sowie die Links zu Impressum und Datenschutz. Danach fragt er nur noch die Angaben zum jeweiligen Angebot ab.
 
 ## angebotsvideo-sendr
 
@@ -46,16 +46,16 @@ Der Skill liefert drei Elemente für ein Sendr-Template:
 2. Subtitel (eine kurze Aussage) als Text für die Video-Sektion
 3. Embedded Code für «Add section → Custom Embed»
 
-Der HTML-Block ergänzt das Angebots-PDF, statt es zu kopieren: ein schlanker Einstieg mit Kennzahlen, darunter Ablauf, Nutzen, Leistungen, Varianten mit Preis-Umschalter, häufige Fragen und das PDF zum Download mit Vorschau. Jeder Punkt wird in 2 bis 4 Sätzen erklärt, wie in einem Infogespräch. Optional übernimmt der Skill Farben, Begriffe und Anrede von der Webseite des Kunden. Der Code ist auf Sendr abgestimmt: nur ASCII, passt seine Höhe selbst an, unter 60 KB.
+Der HTML-Block ergänzt das Angebots-PDF, statt es zu kopieren: ein schlanker Einstieg mit Kennzahlen, darunter Ablauf, Nutzen, Leistungen, Varianten mit Preis-Umschalter, häufige Fragen und das PDF zum Download mit Vorschau. Jeder Punkt wird in 2 bis 4 Sätzen erklärt, wie in einem Infogespräch. Optional personalisiert der Skill den Block mit der Webseite des Kunden, einer Zusammenfassung des Angebotsmeetings oder dem Link zum Meeting-Protokoll (z. B. tl;dv). Der Code ist auf Sendr abgestimmt: nur ASCII, passt seine Höhe selbst an, unter 60 KB.
 
 Ablauf:
 
-1. Angebot (und optional die Webseite des Kunden) an die KI geben.
+1. Angebot (optional mit Webseite des Kunden, Meeting-Zusammenfassung oder Protokoll-Link) an die KI geben.
 2. In der Sendr Chrome Extension ein Video mit der Webcam aufnehmen.
 3. Überschrift und Subtitel in die Video-Sektion, den HTML-Block als Custom Embed einfügen. PDF-Platzhalter durch den Link ersetzen.
 4. Die URL der Sendr-Seite in E-Mail oder Nachricht einfügen.
 
-Nutzt dieselbe Profil-Datei wie «angebotsvideo» (mit zusätzlichen Farb- und Schriftfeldern).
+Nutzt dieselbe Profil-Datei wie «angebotsvideo».
 
 Installation: wie oben, mit `AiBoris/angebotsvideo@angebotsvideo-sendr` bei `npx skills add`.
 
