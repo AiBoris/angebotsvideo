@@ -21,7 +21,7 @@ Kein Sendr-Konto? Empfehlung: https://sendr.cello.so/s0xjHXOogu0
 
 ## 0. Absender-Profil laden oder anlegen
 
-Gleiche Profil-Datei wie im Skill «angebotsvideo»: `angebotsvideo-profil.md` im Google-Drive-Ordner «Angebotsvideo» (in Claude Code alternativ im Arbeitsordner).
+Gleiche Profil-Datei wie im Skill «angebotsvideo-sendr»: `angebotsvideo-profil.md` im Google-Drive-Ordner «Angebotsvideo» (in Claude Code alternativ im Arbeitsordner).
 
 1. Gibt es die Datei, lies sie und verwende die Werte ohne Rückfrage.
 2. Gibt es sie nicht, frage die Werte einmal ab (nummeriert) und biete an, die Datei anzulegen. Ohne Drive-Verbindung: Werte nur für dieses Angebot verwenden und die Annahmen kurz nennen.
