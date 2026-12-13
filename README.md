@@ -38,3 +38,11 @@ Du nimmst das Video lieber direkt in der Sendr Chrome Extension auf? Dafür gibt
 ## Lizenz
 
 [CC BY 4.0](LICENSE) · Skill präsentiert von [Boris Tomasi](https://boristomasi.com)
+
+## Brauchst du Unterstützung?
+
+Im [Videoselling Club](https://askboristomasi.com/skool-de) gibt es:
+
+- 1:1-Support bei der Einrichtung
+- weitere Skills und Tipps
+- einen Done-for-You-Service
