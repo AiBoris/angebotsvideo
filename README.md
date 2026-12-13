@@ -33,7 +33,7 @@ Beim ersten Einsatz legt der Skill die Datei `angebotsvideo-profil.md` im Drive-
 
 ## Variante mit Webcam-Video aus Sendr
 
-Du nimmst das Video lieber direkt in der Sendr Chrome Extension auf? Dafür gibt es den Skill [angebotsvideo-sendr](https://github.com/AiBoris/angebotsvideo-sendr).
+Du nimmst das Video lieber direkt in der Sendr Chrome Extension auf? Dafür gibt es den Skill [Angebotsvideo via Sendr DE](https://github.com/AiBoris/angebotsvideo-sendr).
 
 ## Lizenz
 
