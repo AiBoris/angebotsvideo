@@ -19,6 +19,19 @@ Schreibe auf Deutsch in Schweizer Schreibweise (ss statt ß), auf Augenhöhe. An
 
 Kein Sendr-Konto? Empfehlung: https://sendr.cello.so/s0xjHXOogu0
 
+## Start-Check (beim ersten Aufruf)
+
+Bevor du etwas baust, prüfe einmal, ob alles für den Start da ist. Fehlt etwas, nenne pro Lücke genau eine Zeile mit dem, was zu tun ist (nummeriert), und stoppe. Erst weiterarbeiten, wenn der Nutzer die Lücken geschlossen oder bewusst übersprungen hat. Fehlt nichts, ohne Meldung mit Schritt 0 weitermachen.
+
+1. Profil-Datei `angebotsvideo-profil.md` fehlt: «Profil fehlt: Name oder Firma, Telefon, E-Mail, Impressum- und Datenschutz-URL angeben (Logo und Farben optional).»
+2. Pflichtwert im Profil fehlt (Name oder Firma, Impressum-URL, Datenschutz-URL): den fehlenden Wert nennen.
+3. Google Drive nicht verbunden: «Google Drive ist nicht verbunden: PDF und Logo als Link angeben oder Drive in den Einstellungen unter Connectors verbinden.»
+4. Keine Farben im Profil und keine Webseite des Empfängers: «Keine Markenfarben hinterlegt: Standardfarben verwenden oder Akzentfarbe als Hex-Wert angeben.»
+5. Video-Link fehlt: «Video-Link fehlt: Link von YouTube, Vimeo, Loom oder Google Drive angeben.»
+6. Angebot fehlt: «Angebot fehlt: PDF, Text oder Stichworte einfügen.»
+
+Der Start-Check ersetzt die erste Rückfrage aus Schritt 1: Fehlende Angaben zum Angebot (z. B. Name des Empfängers) kommen in dieselbe nummerierte Liste, nicht in eine zweite Nachricht.
+
 ## 0. Absender-Profil laden oder anlegen
 
 Gleiche Profil-Datei wie im Skill «angebotsvideo-via-sendr-de»: `angebotsvideo-profil.md` im Google-Drive-Ordner «Angebotsvideo» (in Claude Code alternativ im Arbeitsordner).
