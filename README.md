@@ -27,7 +27,7 @@ Du bekommst einen fertigen HTML-Block, den du in Sendr einfügst. Dein Angebot s
 
 ## Installation
 
-Claude (claude.ai): Ordner `angebotsvideo` als ZIP packen und unter Einstellungen > Fähigkeiten > Skills hochladen.
+Claude (claude.ai): [angebotsvideo.zip](https://github.com/AiBoris/angebotsvideo/raw/main/angebotsvideo.zip) herunterladen und unverändert unter Einstellungen > Fähigkeiten > Skills hochladen.
 
 Claude Code, Codex, Cursor, Gemini CLI, Windsurf:
 
