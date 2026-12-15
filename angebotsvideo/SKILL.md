@@ -62,6 +62,9 @@ Ablauf:
 - E-Mail: 
 - Impressum-URL: 
 - Datenschutz-URL: 
+- Bewertungen (optional): Quelle, Link, Gesamtbewertung und Anzahl (z. B. Google, 4,9 von 5, 87 Bewertungen)
+- Kundenstimmen (optional, 1 bis 3): «Zitat» – Name, Funktion, Firma
+- Referenzen, Zertifikate, Auszeichnungen (optional): 
 - Club-Hinweis gezeigt: false
 ```
 
@@ -85,6 +88,8 @@ Frage nur nach, was fehlt, in EINER nummerierten Nachricht:
 3. Video-Link (YouTube, Vimeo, Loom oder Google Drive)
 4. Optional: Link zum Angebots-PDF (sonst Platzhalter)
 5. Optional, für die Personalisierung: Webseite des Empfängers, Zusammenfassung des Angebotsmeetings, Link zum Meeting-Protokoll (z. B. tl;dv)
+
+**Vertrauenselemente:** Stehen im Profil keine, frage in derselben Nachricht einmal danach: «Vertrauenselemente (optional): Link zu deinen Bewertungen (z. B. Google, ProvenExpert, Trustpilot) oder zur Seite mit Kundenstimmen, oder direkt 1 bis 3 Kundenstimmen mit Name und Firma, Referenzkunden, Zertifikate oder Auszeichnungen.» Gibt der Nutzer einen Link, lies die Seite und übernimm nur, was dort steht: Gesamtbewertung mit Anzahl und 2 bis 3 Kundenstimmen wörtlich mit Name. Neue Angaben im Profil speichern, damit sie beim nächsten Angebot ohne Rückfrage da sind. Sagt der Nutzer «keine», nicht mehr fragen und das im Profil vermerken.
 
 Ziehe daraus: Ergebnis für den Empfänger, Ausgangslage, harte Zahlen, Ablauf, Nutzen, Leistungen, Varianten mit Preisen, Optionen, Zusatzkosten, Bedingungen, Zeitrahmen, nächster Schritt.
 
@@ -140,15 +145,16 @@ Abschnitte in dieser Reihenfolge, leere weglassen:
 4. **Was Sie davon haben** (3 bis 4 Nutzen mit Icon und je 2 bis 3 Sätzen Erklärung). Hier darf die Ausgangslage aus dem Angebot vorkommen. Gibt es zwei Seiten mit Nutzen (z. B. Empfänger und dessen Kunden), zwei Spalten mit Kopfzeile.
 5. **Was Sie bekommen** (Leistungen als Aufklapp-Liste, nummeriert, im aufgeklappten Teil 2 bis 4 Sätze: Umfang, Ablauf, warum).
    Bei Varianten: Punkte in «Das ist drin» konkret und ausgeschrieben («Lohnabrechnung bis 10 Personen, jede weitere 25 € pro Monat»), nicht nur Stichworte.
-6. **Investition / Welche Variante passt?**
+6. **Was andere sagen** (nur wenn Vertrauenselemente vorliegen, sonst weglassen): oben die Gesamtbewertung mit Sternen, Zahl, Anzahl und Quelle, verlinkt auf die Quelle. Darunter 2 bis 3 Kundenstimmen als Karten: Zitat wörtlich, darunter Name, Funktion und Firma. Passt eine Stimme zur Branche oder zum Anliegen des Empfängers, kommt sie zuerst. Referenzen, Zertifikate oder Auszeichnungen als eine kurze Zeile darunter. Nichts erfinden, nichts umformulieren, keine Stimmen ohne Namen.
+7. **Investition / Welche Variante passt?**
    - Eine Variante: Preiskarte, daneben eine Karte mit Ablauf oder Option.
    - Mehrere Varianten: Umschalter (Tabs) mit Preis im Tab-Label («Tarif M · 449 €»). Je Variante eine Karte «Das ist drin» und die Preiskarte. Die empfohlene oder umfassendere Variante ist vorausgewählt und hervorgehoben.
    - Rabatt: alter Preis durchgestrichen, Frist als Badge. Zusatzkosten (z. B. Hosting, Jahresabschluss) als kleine Zeile darunter.
    - Kein Preis im Angebot: Abschnitt weglassen und in den Fragen erklären, wie der Preis zustande kommt (wie im Angebot).
-7. **Häufige Fragen** (Aufklapp-Liste, 3 bis 4 Fragen, jede Antwort 2 bis 4 Sätze, nur mit Inhalten aus dem Angebot: Zusatzkosten, Laufzeit und Kündigung, Zeitrahmen, Verschiebung, Datenschutz, was der Empfänger liefern muss).
-8. **Das Angebot zum Nachlesen:** Download-Button und Vorschau des PDFs (Links siehe Abschnitt PDF).
-9. **Abschluss** (dunkle Box): Frage («Welcher Tarif passt zu Ihrer Praxis?»), weisser Button, Kontaktzeile.
-10. **Footer** (immer vollständig).
+8. **Häufige Fragen** (Aufklapp-Liste, 3 bis 4 Fragen, jede Antwort 2 bis 4 Sätze, nur mit Inhalten aus dem Angebot: Zusatzkosten, Laufzeit und Kündigung, Zeitrahmen, Verschiebung, Datenschutz, was der Empfänger liefern muss).
+9. **Das Angebot zum Nachlesen:** Download-Button und Vorschau des PDFs (Links siehe Abschnitt PDF).
+10. **Abschluss** (dunkle Box): Frage («Welcher Tarif passt zu Ihrer Praxis?»), weisser Button, Kontaktzeile.
+11. **Footer** (immer vollständig).
 
 CTA-Ziel: Telefon `tel:` mit Ländervorwahl (z. B. `tel:+497031123456`), E-Mail `mailto:adresse?subject=<Titel URL-kodiert>`, sonst Link. Fehlt ein CTA im Angebot, E-Mail aus dem Profil mit dem Label «Rückmeldung geben». Links im Block mit `target="_top"` (mailto, tel) bzw. `target="_blank"` (Webseiten).
 
@@ -254,6 +260,14 @@ CSS und Script unverändert übernehmen, nur die Theme-Werte aus Profil oder Web
   .avs-credit{font-size:11px;opacity:.8}
   .avs-logo{text-align:center;margin:0 0 18px}
   .avs-logo img{height:40px;width:auto;max-width:200px}
+  .avs-rating{text-align:center;margin:0 0 16px}
+  .avs-stars{color:#f5b301;font-size:22px;letter-spacing:2px}
+  .avs-rating b{font-size:20px;margin-left:6px}
+  .avs-rating a{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+  .avs-quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:14px}
+  .avs-quote{background:var(--soft);border-radius:16px;padding:18px}
+  .avs-quote p{font-size:15px;line-height:1.55;margin:0 0 10px}
+  .avs-quote span{font-size:13px;color:var(--muted)}
   .avs-js .avs-rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
   .avs-js .avs-rv.avs-in{opacity:1;transform:none}
   @media (max-width:600px){
@@ -365,6 +379,15 @@ CSS und Script unverändert übernehmen, nur die Theme-Werte aus Profil oder Web
   <p class="avs-small">ZUSATZKOSTEN UND KONDITIONEN</p>
 </div>
 
+<!-- Vertrauen (nur wenn vorhanden): Sterne als &#9733;, Zitate woertlich -->
+<div class="avs-rv"><h3>WAS ANDERE SAGEN</h3>
+  <div class="avs-rating"><span class="avs-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><b>BEWERTUNG</b><a href="QUELLE_URL" target="_blank" rel="noopener">ANZAHL Bewertungen auf QUELLE</a></div>
+  <div class="avs-quotes">
+    <div class="avs-quote"><p>&laquo;ZITAT&raquo;</p><span>NAME, FUNKTION, FIRMA</span></div>
+  </div>
+  <p class="avs-small">REFERENZEN, ZERTIFIKATE (optional)</p>
+</div>
+
 <!-- PDF -->
 <div class="avs-rv"><h3>DAS ANGEBOT ZUM NACHLESEN</h3>
   <div class="avs-pdf">
@@ -423,13 +446,15 @@ CSS und Script unverändert übernehmen, nur die Theme-Werte aus Profil oder Web
 7. Bei mehreren Varianten: Tabs mit Preis im Label, genau eine Variante vorausgewählt.
 8. Anrede einheitlich (Sie oder du) in Gruss, Subtitel, Abschnitts-Überschriften und Block.
 9. PDF-Links gesetzt oder als Platzhalter in den Annahmen genannt. Footer vollständig.
+10. Bewertungen und Kundenstimmen stehen wörtlich so in der Quelle oder beim Nutzer, jeweils mit Name. Ohne Vertrauenselemente fehlt der Abschnitt ganz.
+11. Der HTML-Block steht vollständig in EINEM Codeblock im Chat, nicht als Datei oder Download.
 
 ## 8. Übergabe
 
-1. Den HTML-Block als Datei `angebot-<empfaenger>.html` speichern und zusätzlich in EINEM Codeblock ausgeben.
+1. Den HTML-Block in EINEM Codeblock (```html) direkt im Chat ausgeben, vollständig und am Stück, damit der Nutzer ihn mit dem Kopieren-Button des Codeblocks übernimmt. Keine Datei, kein Download, kein Artefakt, nicht aufteilen.
 2. Annahmen (z. B. fehlendes Profil, PDF-Platzhalter) kurz nummeriert nennen.
 3. Danach nur diese Kurzanleitung:
-    1. In Sendr den HTML-Block als Custom Embed einfügen. Die PDF-Platzhalter durch den Link ersetzen.
+    1. Den HTML-Block mit dem Kopieren-Button am Codeblock kopieren und in Sendr als Custom Embed einfügen. Die PDF-Platzhalter durch den Link ersetzen.
     2. Die Seite in der Vorschau öffnen: Video abspielen, PDF-Vorschau und Button einmal testen.
     3. Die URL der Sendr-Seite kopieren und in E-Mail oder Nachricht einfügen.
 
@@ -448,3 +473,4 @@ CSS und Script unverändert übernehmen, nur die Theme-Werte aus Profil oder Web
 3. Das PDF nicht nachbauen und keine Marketingseite: Infogespräch statt Floskeln.
 4. Keine Personalisierung aus anderen Quellen als Webseite, Meeting-Zusammenfassung oder Meeting-Protokoll.
 5. Keine Layout-Varianten und keine Rückfragen zum Design.
+6. Keine Bewertungen, Kundenstimmen oder Referenzen erfinden oder umformulieren.
