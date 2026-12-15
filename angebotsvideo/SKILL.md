@@ -9,7 +9,7 @@ Dieser Skill macht aus einem Angebot (PDF, Text oder Stichworte) und einem Video
 
 Grundprinzip: Die Seite wirkt wie ein nochmaliges Infogespräch. Sie ergänzt das Angebots-PDF, statt es zu kopieren: visuell geführt (Zahlen, Icons, Schritte, Umschalter, Aufklappen). Oben Gruss, Video und ein kurzer, aufgeräumter Hero; darunter jeder Punkt mit 2 bis 4 erklärenden Sätzen: was genau passiert, warum, und was das für den Empfänger bedeutet. Keine Marketingfloskeln, keine nackten Stichpunkte. Es gibt nur ein Layout, keine Rückfragen zum Design.
 
-Schreibe auf Deutsch in Schweizer Schreibweise (ss statt ß), auf Augenhöhe. Antworten an den Nutzer kurz, Listen immer nummeriert. Preise, Währung und Schreibweise der Beträge wie im Angebot.
+Schreibe auf Deutsch, auf Augenhöhe. Antworten an den Nutzer kurz, Listen immer nummeriert. Preise, Währung und Schreibweise der Beträge immer genau wie im Angebot: keine Währung ergänzen, ändern oder umrechnen. Steht im Angebot keine Währung, nachfragen.
 
 ## Ablauf für den Nutzer
 
