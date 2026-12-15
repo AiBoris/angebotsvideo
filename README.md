@@ -51,8 +51,10 @@ Du nimmst das Video lieber direkt in der Sendr Chrome Extension auf? Dafür gibt
 
 ## Brauchst du Unterstützung?
 
-Im kostenlosen [Videoselling Club](https://askboristomasi.com/skool-de) gibt es:
+Im [Videoselling Club](https://askboristomasi.com/skool-de) gibt es:
 
 - 1:1-Support bei der Einrichtung
 - weitere Skills und Tipps
 - einen Done-for-You-Service
+
+Du kannst kostenlos Mitglied werden.
